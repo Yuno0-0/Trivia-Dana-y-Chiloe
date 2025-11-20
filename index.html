@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia de Películas</title>
+    
+   
+    <link href="https://fonts.googleapis.com/css2?family=Sixtyfour&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Signika+Negative:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <header class="header">
+        <div class="logo">
+            <img src="Me-removebg-preview.png" alt="Logo Trivia" class="logo-img">
+            <span class="logo-text">Trivia de Películas (๑>؂•̀๑)</span>
+        </div>
+        <nav class="menu">
+            <a href="#" id="link-inicio">Inicio</a>
+            <a href="#" id="link-puntuaciones">Puntuaciones ☆⌒(ゝ。∂)</a>
+        </nav>
+    </header>
+
+   
+    <main id="seccion-inicio" class="seccion activa">
+        <div id="quiz-container">
+            <div class="logo-centrado">
+                <img src="ss.png" alt="Logo" class="logo-img-grande">
+            </div>
+            <h1>Trivia de Películas</h1>
+            <p>¡¿Qué tanto sabes de películas?!</p>
+            
+            <div class="contenedor-nombre">
+                <label for="nombre-jugador">Tu nombre:</label>
+                <input type="text" id="nombre-jugador" placeholder="Ej: Chiloe" maxlength="15" autocomplete="off">
+            </div>
+            
+            <button id="btn-iniciar" class="boton-jugar">¡Empezar Juego!</button>
+
+            <div class="info-inicio">
+                <h3> ˙𐃷˙ ¿Cómo jugar?</h3>
+                <ol>
+                    <li>Elige un género de películas</li>
+                    <li>Responde 3 preguntas</li>
+                    <li>Gana 1 punto por cada acierto</li>
+                    <li>¡Tu puntaje se guardará en "Puntuaciones"!</li>
+                </ol>
+            </div>
+        </div>
+    </main>
+
+    
+    <main id="seccion-trivia" class="seccion">
+        <div id="quiz-container">
+            <div id="genre-selector">
+                <button data-genre="Acción">Acción</button>
+                <button data-genre="Comedia">Comedia</button>
+                <button data-genre="Ciencia Ficción">Ciencia Ficción</button>
+                <button data-genre="Terror">Terror</button>
+                <button data-genre="Rom-Com">Rom-Com</button>
+            </div>
+            
+            <div id="question-area" style="display:none;">
+                <div id="question-image-container">
+                    <img id="question-image" src="" alt="Imagen de la pregunta" style="display:none;">
+                </div>
+                <p id="question-text"></p>
+                <div id="options-container"></div>
+                <button id="submit-btn" disabled>Comprobar Respuesta</button>
+                <p id="feedback"></p>
+                <button id="home-btn" style="display:none;">Volver a Géneros</button>
+            </div>
+        </div>
+    </main>
+
+    
+    <main id="seccion-puntuaciones" class="seccion">
+        <div id="quiz-container">
+            <h1>Puntuaciones</h1>
+            <div id="tabla-puntuaciones">
+                <div class="encabezado-tabla">
+                    <span>ᯓ★Jugador</span>
+                    <span>ᯓ★Género</span>
+                    <span>ᯓ★Puntaje</span>
+                    <span>ᯓ★Fecha</span>
+                </div>
+                <div id="lista-puntuaciones">
+                   
+                </div>
+            </div>
+            <button id="btn-volver-inicio-puntajes" class="boton-volver">Volver al Inicio</button>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
